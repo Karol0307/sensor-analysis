@@ -30,3 +30,5 @@ if __name__ == "__main__":
     anomalies = check_limits(sensor_data)
     print(f"Przekroczenia limitu: {anomalies}")
     save_report(sensor_data)
+
+#### add more function in the future
